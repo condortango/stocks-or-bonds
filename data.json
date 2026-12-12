@@ -1,9 +1,9 @@
 {
-  "updated_at": "2026-12-11T06:36:31Z",
+  "updated_at": "2026-12-12T06:33:40Z",
   "rf": {
-    "value": 4.93,
+    "value": 4.88,
     "unit": "%",
-    "as_of": "2026-12-10",
+    "as_of": "2026-12-11",
     "update": "daily",
     "source": "US Treasury daily par yield curve, 10-year",
     "url": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates/TextView?type=daily_treasury_yield_curve"
@@ -32,41 +32,41 @@
     "url": "https://www.multpl.com/s-p-500-dividend-yield"
   },
   "spx": {
-    "value": 7258.07,
-    "as_of": "2026-12-09",
+    "value": 7066.17,
+    "as_of": "2026-12-11",
     "time": null,
     "update": "daily",
     "source": "S&P 500 close (FRED SP500)",
     "url": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=SP500"
   },
   "fwd_pe": {
-    "value": 17.5,
-    "spx_ref": 7405.98,
-    "spx_ref_date": "2026-12-03",
-    "report_date": "2026-12-04",
+    "value": 16.6,
+    "spx_ref": 7046.57,
+    "spx_ref_date": "2026-12-10",
+    "report_date": "2026-12-11",
     "update": "weekly",
     "source": "FactSet Earnings Insight, forward 12-month P/E",
-    "url": "https://advantage.factset.com/hubfs/Website/Resources%20Section/Research%20Desk/Earnings%20Insight/EarningsInsight_120426.pdf"
+    "url": "https://advantage.factset.com/hubfs/Website/Resources%20Section/Research%20Desk/Earnings%20Insight/EarningsInsight_121126.pdf"
   },
   "D1": {
-    "value": 423.2,
-    "as_of": "2026-12-03",
+    "value": 424.49,
+    "as_of": "2026-12-10",
     "update": "derived",
     "formula": "fwd_pe.spx_ref / fwd_pe.value"
   },
   "g": {
-    "value": 3.239,
-    "as_of": "2026-12-10",
+    "value": 3.013,
+    "as_of": "2026-12-11",
     "update": "derived",
     "formula": "rf + beta * erp - D1 / spx * 100"
   },
   "g1_default": {
-    "value": 16.5,
+    "value": 16.3,
     "unit": "%",
     "year": 2027,
-    "as_of": "2026-12-04",
+    "as_of": "2026-12-11",
     "update": "weekly",
     "source": "FactSet Earnings Insight, CY2027 S&P 500 EPS growth estimate",
-    "url": "https://advantage.factset.com/hubfs/Website/Resources%20Section/Research%20Desk/Earnings%20Insight/EarningsInsight_120426.pdf"
+    "url": "https://advantage.factset.com/hubfs/Website/Resources%20Section/Research%20Desk/Earnings%20Insight/EarningsInsight_121126.pdf"
   }
 }
