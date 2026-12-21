@@ -1,9 +1,9 @@
 {
-  "updated_at": "2026-12-19T17:38:18Z",
+  "updated_at": "2026-12-21T21:40:50Z",
   "rf": {
-    "value": 4.98,
+    "value": 5.02,
     "unit": "%",
-    "as_of": "2026-12-18",
+    "as_of": "2026-12-21",
     "update": "daily",
     "source": "US Treasury daily par yield curve, 10-year",
     "url": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates/TextView?type=daily_treasury_yield_curve"
@@ -36,8 +36,8 @@
     "as_of": "2026-12-18",
     "time": null,
     "update": "daily",
-    "source": "S&P 500 close (Yahoo ^GSPC)",
-    "url": "https://query1.finance.yahoo.com/v8/finance/chart/%5EGSPC?range=1mo&interval=1d"
+    "source": "S&P 500 close (FRED SP500)",
+    "url": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=SP500"
   },
   "fwd_pe": {
     "value": 16.9,
@@ -55,8 +55,8 @@
     "formula": "fwd_pe.spx_ref / fwd_pe.value"
   },
   "g": {
-    "value": 3.288,
-    "as_of": "2026-12-18",
+    "value": 3.328,
+    "as_of": "2026-12-21",
     "update": "derived",
     "formula": "rf + beta * erp - D1 / spx * 100"
   },
